@@ -1,8 +1,19 @@
-const HomePage = ({}) => {
+import Link from "next/link";
+import Hero from "@/components/Hero";
+import InfoBoxes from "@/components/InfoBoxes";
+import FeaturedProperties from "@/components/FeaturedProperties";
+import HomeProperties from "@/components/HomeProperties";
+
+const HomePage = () => {
+ 
   return (
-    <div>
-      <h1 className ='text-2xl'>Home Page</h1>
-    </div>
-  )
-}
+    <> 
+      <Hero />
+      <InfoBoxes />
+      <FeaturedProperties />
+      <HomeProperties />
+    </>
+  );
+};
+
 export default HomePage;

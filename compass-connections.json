@@ -1,0 +1,26 @@
+{
+  "type": "Compass Connections",
+  "version": {
+    "$numberInt": "1"
+  },
+  "connections": [
+    {
+      "id": "49670a79-9e93-487c-b262-698b248f82ab",
+      "lastUsed": {
+        "$date": {
+          "$numberLong": "1769299982084"
+        }
+      },
+      "favorite": {
+        "name": "propertypulse.x1wfqho.mongodb.net"
+      },
+      "savedConnectionType": "recent",
+      "connectionOptions": {
+        "connectionString": "mongodb+srv://akwasi_adzimah:414&261adh$@propertypulse.x1wfqho.mongodb.net/",
+        "oidc": {
+          "serializedState": "eyJvaWRjUGx1Z2luU3RhdGVWZXJzaW9uIjoxLCJzdGF0ZSI6W119"
+        }
+      }
+    }
+  ]
+}
